@@ -1,0 +1,460 @@
+{
+  "model_name": "Gradient Boosting",
+  "target": "G3",
+  "features": [
+    "school",
+    "sex",
+    "age",
+    "address",
+    "famsize",
+    "Pstatus",
+    "Medu",
+    "Fedu",
+    "Mjob",
+    "Fjob",
+    "reason",
+    "guardian",
+    "traveltime",
+    "studytime",
+    "failures",
+    "schoolsup",
+    "famsup",
+    "paid",
+    "activities",
+    "nursery",
+    "higher",
+    "internet",
+    "romantic",
+    "famrel",
+    "freetime",
+    "goout",
+    "Dalc",
+    "Walc",
+    "health"
+  ],
+  "excluded_columns": [
+    "G1",
+    "G2",
+    "absences"
+  ],
+  "random_state": 42,
+  "test_size": 0.2,
+  "dataset_rows": 395,
+  "training_rows": 316,
+  "test_rows": 79,
+  "artifact_training_rows": 395,
+  "scikit_learn_version": "1.6.1",
+  "cross_validation": {
+    "Linear Regression": {
+      "mean_mae": 3.4973355917312965,
+      "std_mae": 0.41943655247573974
+    },
+    "Ridge Regression": {
+      "mean_mae": 3.4807614490630856,
+      "std_mae": 0.4194810300821845
+    },
+    "Random Forest": {
+      "mean_mae": 3.2987891602826,
+      "std_mae": 0.4205978706409152
+    },
+    "Gradient Boosting": {
+      "mean_mae": 3.2458640541786834,
+      "std_mae": 0.4295119759781216
+    },
+    "Extra Trees": {
+      "mean_mae": 3.5660117669753086,
+      "std_mae": 0.35142112777715745
+    }
+  },
+  "test_metrics": {
+    "mae": 3.3735585993217576,
+    "rmse": 4.205685921731284,
+    "r2": 0.1373931578399631
+  },
+  "holdout_predictions": {
+    "actual": [
+      10.0,
+      12.0,
+      5.0,
+      10.0,
+      9.0,
+      13.0,
+      18.0,
+      6.0,
+      0.0,
+      14.0,
+      15.0,
+      7.0,
+      15.0,
+      10.0,
+      14.0,
+      8.0,
+      8.0,
+      11.0,
+      15.0,
+      0.0,
+      14.0,
+      16.0,
+      16.0,
+      6.0,
+      0.0,
+      19.0,
+      11.0,
+      12.0,
+      17.0,
+      10.0,
+      8.0,
+      10.0,
+      15.0,
+      13.0,
+      8.0,
+      5.0,
+      0.0,
+      15.0,
+      14.0,
+      8.0,
+      5.0,
+      11.0,
+      14.0,
+      9.0,
+      15.0,
+      10.0,
+      11.0,
+      13.0,
+      13.0,
+      16.0,
+      13.0,
+      15.0,
+      12.0,
+      10.0,
+      6.0,
+      12.0,
+      11.0,
+      0.0,
+      16.0,
+      17.0,
+      14.0,
+      10.0,
+      10.0,
+      6.0,
+      9.0,
+      17.0,
+      8.0,
+      10.0,
+      9.0,
+      15.0,
+      6.0,
+      10.0,
+      15.0,
+      19.0,
+      12.0,
+      6.0,
+      9.0,
+      15.0,
+      5.0
+    ],
+    "predicted": [
+      2.5660752705925076,
+      8.906557228514414,
+      8.129196190656147,
+      10.123608522050873,
+      10.306632586557996,
+      10.045311389687337,
+      11.680447489614304,
+      11.691794534783538,
+      10.891170261694018,
+      10.97132675519574,
+      11.435914072018969,
+      12.385515038986842,
+      10.732435120188278,
+      11.76679500287277,
+      9.883383804093766,
+      10.328445139226396,
+      10.533680886041747,
+      9.918479499927654,
+      11.214056983809863,
+      8.781471225904053,
+      10.87523806698139,
+      11.552679443108904,
+      12.05602832252257,
+      9.873845436714648,
+      11.361468583397713,
+      12.246310887946908,
+      12.377434496786767,
+      11.594046697699529,
+      12.585349201330526,
+      13.31771930177307,
+      8.419388685787702,
+      10.586408923791467,
+      13.27792397996748,
+      10.47893402571159,
+      11.70104368689459,
+      8.828524033904563,
+      8.173052791901855,
+      10.892906556136108,
+      10.884810467888075,
+      6.537778979474394,
+      4.290786094447417,
+      11.112638994433748,
+      10.448415860447325,
+      5.327528290906312,
+      10.81558334668376,
+      12.074698462195451,
+      10.765972755201659,
+      8.568025359207327,
+      12.46845795367701,
+      12.354964208947132,
+      9.325161122690247,
+      12.875417780283499,
+      11.863152385524256,
+      10.82540071433318,
+      10.70815991380104,
+      9.958630522545429,
+      10.48087654797598,
+      10.152807405266259,
+      11.708519332785915,
+      11.591791397894605,
+      11.39488864515,
+      11.743743404196511,
+      4.133166546484314,
+      10.446621952355905,
+      7.904905502949113,
+      10.358885657000949,
+      7.770819501659389,
+      10.621537842748365,
+      9.744531425184993,
+      12.515246296311012,
+      11.665777620193268,
+      10.663358820698214,
+      11.477760406954301,
+      12.249214742810723,
+      10.047577202036583,
+      11.215277026327474,
+      11.777221024209322,
+      13.311132095164922,
+      5.525033208897821
+    ]
+  },
+  "feature_importance": [
+    {
+      "feature": "categorical__school_GP",
+      "importance": 0.0
+    },
+    {
+      "feature": "categorical__school_MS",
+      "importance": 0.0
+    },
+    {
+      "feature": "categorical__sex_F",
+      "importance": 0.017100724596442424
+    },
+    {
+      "feature": "categorical__sex_M",
+      "importance": 0.022271160540812195
+    },
+    {
+      "feature": "categorical__address_R",
+      "importance": 0.0
+    },
+    {
+      "feature": "categorical__address_U",
+      "importance": 0.0012000309633175407
+    },
+    {
+      "feature": "categorical__famsize_GT3",
+      "importance": 0.004849787352743085
+    },
+    {
+      "feature": "categorical__famsize_LE3",
+      "importance": 0.006392449411582232
+    },
+    {
+      "feature": "categorical__Pstatus_A",
+      "importance": 0.0
+    },
+    {
+      "feature": "categorical__Pstatus_T",
+      "importance": 0.0
+    },
+    {
+      "feature": "categorical__Mjob_at_home",
+      "importance": 0.012318709177202295
+    },
+    {
+      "feature": "categorical__Mjob_health",
+      "importance": 0.014266781568642296
+    },
+    {
+      "feature": "categorical__Mjob_other",
+      "importance": 0.00429252287849025
+    },
+    {
+      "feature": "categorical__Mjob_services",
+      "importance": 0.028000411034395177
+    },
+    {
+      "feature": "categorical__Mjob_teacher",
+      "importance": 0.004509171913636345
+    },
+    {
+      "feature": "categorical__Fjob_at_home",
+      "importance": 0.0
+    },
+    {
+      "feature": "categorical__Fjob_health",
+      "importance": 0.0
+    },
+    {
+      "feature": "categorical__Fjob_other",
+      "importance": 0.0
+    },
+    {
+      "feature": "categorical__Fjob_services",
+      "importance": 0.0
+    },
+    {
+      "feature": "categorical__Fjob_teacher",
+      "importance": 0.013678582116609748
+    },
+    {
+      "feature": "categorical__reason_course",
+      "importance": 0.012853546500429495
+    },
+    {
+      "feature": "categorical__reason_home",
+      "importance": 0.0
+    },
+    {
+      "feature": "categorical__reason_other",
+      "importance": 0.00614226979808222
+    },
+    {
+      "feature": "categorical__reason_reputation",
+      "importance": 0.010726354869249683
+    },
+    {
+      "feature": "categorical__guardian_father",
+      "importance": 0.0
+    },
+    {
+      "feature": "categorical__guardian_mother",
+      "importance": 0.0
+    },
+    {
+      "feature": "categorical__guardian_other",
+      "importance": 0.03691857921075584
+    },
+    {
+      "feature": "categorical__schoolsup_no",
+      "importance": 0.008668002249413508
+    },
+    {
+      "feature": "categorical__schoolsup_yes",
+      "importance": 0.01581876687821941
+    },
+    {
+      "feature": "categorical__famsup_no",
+      "importance": 0.005405088387419014
+    },
+    {
+      "feature": "categorical__famsup_yes",
+      "importance": 0.0047316403363684345
+    },
+    {
+      "feature": "categorical__paid_no",
+      "importance": 0.0021720435762912506
+    },
+    {
+      "feature": "categorical__paid_yes",
+      "importance": 0.012744718605248027
+    },
+    {
+      "feature": "categorical__activities_no",
+      "importance": 0.0
+    },
+    {
+      "feature": "categorical__activities_yes",
+      "importance": 0.0
+    },
+    {
+      "feature": "categorical__nursery_no",
+      "importance": 0.0
+    },
+    {
+      "feature": "categorical__nursery_yes",
+      "importance": 0.0
+    },
+    {
+      "feature": "categorical__higher_no",
+      "importance": 0.008419718965646496
+    },
+    {
+      "feature": "categorical__higher_yes",
+      "importance": 0.005913553993803334
+    },
+    {
+      "feature": "categorical__internet_no",
+      "importance": 0.0031908710681761224
+    },
+    {
+      "feature": "categorical__internet_yes",
+      "importance": 0.00012988762179515906
+    },
+    {
+      "feature": "categorical__romantic_no",
+      "importance": 0.006637414672539088
+    },
+    {
+      "feature": "categorical__romantic_yes",
+      "importance": 0.011166130339673072
+    },
+    {
+      "feature": "ordinal__Medu",
+      "importance": 0.05573637200396221
+    },
+    {
+      "feature": "ordinal__Fedu",
+      "importance": 0.02059503544332677
+    },
+    {
+      "feature": "ordinal__traveltime",
+      "importance": 0.011324983596339802
+    },
+    {
+      "feature": "ordinal__studytime",
+      "importance": 0.06562679980792349
+    },
+    {
+      "feature": "ordinal__failures",
+      "importance": 0.3729735968579365
+    },
+    {
+      "feature": "ordinal__famrel",
+      "importance": 0.0026004839105118354
+    },
+    {
+      "feature": "ordinal__freetime",
+      "importance": 0.06671397673201526
+    },
+    {
+      "feature": "ordinal__goout",
+      "importance": 0.04964722191484942
+    },
+    {
+      "feature": "ordinal__Dalc",
+      "importance": 0.005579368450342702
+    },
+    {
+      "feature": "ordinal__Walc",
+      "importance": 0.01322404924558671
+    },
+    {
+      "feature": "ordinal__health",
+      "importance": 0.02192740978197168
+    },
+    {
+      "feature": "numerical__age",
+      "importance": 0.03353178362824999
+    }
+  ]
+}

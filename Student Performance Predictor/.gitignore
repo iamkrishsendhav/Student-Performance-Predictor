@@ -1,0 +1,44 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments and local environment variables
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Unused copies and source files not required by the app
+data/student+performance/student.zip
+data/student+performance/.student.zip_old
+data/student+performance/student/student-por.csv
+data/student+performance/student/student-merge.R
+
+# Keep the app's small dataset and model artifacts versionable.
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary, generated, editor, and operating-system files
+*.tmp
+*.temp
+*.bak
+*.orig
+*.swp
+*.swo
+*~
+*.log
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+.vscode/
+.DS_Store
+Thumbs.db
